@@ -125,4 +125,4 @@ MLflow ექსპერიმენტების ბმული: https://da
 - **Val AUC:** 0.9460
 - **Kaggle Public Score:** 0.9218
 - **Pipeline:** მოიცავს FraudPreprocessor და FraudFeatureEngineer ტრანსფორმერებს, პირდაპირ raw data-ზე მუშაობს
-(graphs/score.png)
+![](graphs/score.png)
