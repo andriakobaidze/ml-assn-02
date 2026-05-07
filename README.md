@@ -68,7 +68,7 @@ IEEE-CIS Fraud Detection არის კეგლის კონკურს�
 
 ## Training
 
-### გატესტებული მოდელები
+### გატესტილი მოდელები
 | მოდელი | Val AUC | მდგომარეობა |
 |--------|---------|-------------|
 | Logistic Regression | 0.8244 | Underfitting |
